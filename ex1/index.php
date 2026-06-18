@@ -5,5 +5,5 @@
     $qtdComprada = 2;
     $totalCompra = $preco * $qtdComprada;
 
-    echo NOME . "<li>Item: $produto <li>Valor Un.: R$ $preco <li>Qtd.: $qtdComprada <li>Total da Compra: = R$ $totalCompra";    
+    echo NOME . "<br>Item: $produto <br>Valor Un.: R$ $preco <br>Qtd.: $qtdComprada <br>Total da Compra: R$ $totalCompra";    
 ?>
